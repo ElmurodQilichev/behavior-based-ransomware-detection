@@ -1,0 +1,6 @@
+Model,TN,FP,FN,TP,Total
+Logistic Regression,496,14,8,457,975
+SVM (RBF),496,14,5,460,975
+Random Forest,492,18,12,453,975
+Gradient Boosting,495,15,5,460,975
+MLP (2 layers),496,14,16,449,975
